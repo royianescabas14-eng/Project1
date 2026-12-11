@@ -6,6 +6,17 @@ were doing.
 
 ![Digital Notebook](docs/screenshots/01-ideas-dark.png)
 
+## Download
+
+Grab the latest Windows build from
+[Releases](https://github.com/royianescabas14-eng/Project1/releases/latest):
+
+- **Portable** — run the `.exe` directly, no install.
+- **Setup** — installer with Start Menu shortcut and an uninstaller.
+
+The builds are unsigned, so Windows SmartScreen may warn on first launch
+(**More info → Run anyway**).
+
 ## Features
 
 - Frameless, always-on-top overlay with optional click-through mode
